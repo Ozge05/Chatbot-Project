@@ -14,7 +14,7 @@ import kotlinx.coroutines.launch
 class ChatUIViewModel : ViewModel() {
     val generativeModel = GenerativeModel(
         modelName = "gemini-2.0-flash", //gemini vision da olabilir.
-        apiKey = "AIzaSyCxUzdWRkeiSrgd0hB5p7FyjcY2TKKo0Tc"
+        apiKey = "**************"
     )
 
     init {
@@ -62,3 +62,4 @@ class ChatUIViewModel : ViewModel() {
         }
     }
 }
+
